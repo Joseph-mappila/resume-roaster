@@ -31,7 +31,7 @@ if st.button("Critique My Resume 🚀"):
 
                 # Send it to the AI
                 genai.configure(api_key=api_key)
-                model = genai.GenerativeModel('gemini-1.5-flash')
+                model = genai.GenerativeModel('gemini-2.5-flash')
                 prompt = f"Act as a strict ATS and expert tech recruiter. Critique this resume. Give an ATS match score out of 100, 3 strengths, 3 weaknesses, and a 3-step action plan to fix it. Here is the resume: {resume_text}"
                 response = model.generate_content(prompt)
                 
